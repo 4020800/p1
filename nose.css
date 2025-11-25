@@ -1,0 +1,74 @@
+body {
+	background-color: #;
+}
+
+.bn {
+	font-family: tahoma;
+}
+
+.barra {
+	overflow: hiden;
+	
+}
+
+.barra ul {
+	
+	justify-content: center;
+}
+
+.barra li {
+	margin-right: 160px;
+	display: inline-block;
+	background-color: #;
+
+}
+
+.barra a {
+	
+	padding: 10px 0;
+	display: block;
+}
+
+.log {
+	display: flex;
+	gap: 20px;
+}
+
+.busqueda {
+	display: flex;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	padding: 5px;
+	width: 90%;
+}
+
+.searchbar {
+	flex-grow: 1;
+	border: none;
+	outline: none;
+	padding: 5px;
+	font-size: 16px;
+}
+
+.searchbutton {
+	border: none;
+	background-color: #a47dab;
+	color: white;
+	width: 200px;
+	padding: 5px 10px;
+	border-radius: 3px;
+	cursor: pointer;
+}
+
+.bbu {
+	
+}
+
+input {
+	width: 900px;
+}
+
+.espacio {
+	height: 200px;
+	width: ;
+}
